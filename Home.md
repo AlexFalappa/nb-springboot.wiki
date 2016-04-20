@@ -1,1 +1,2 @@
-Welcome to the nb-springboot wiki!
+# NB SpringBoot
+Welcome to the NetBeans SpringBoot plugin wiki!
