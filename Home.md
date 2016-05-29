@@ -1,2 +1,5 @@
 # NB SpringBoot
-Welcome to the NetBeans SpringBoot plugin wiki!
+NB SpringBoot is a NetBeans plugin for easing programming with the Spring Boot framework.
+
+## Features
+
