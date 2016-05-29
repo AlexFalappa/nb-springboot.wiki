@@ -1,3 +1,0 @@
-## Basic Project
-
-## Initializr project
