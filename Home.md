@@ -3,5 +3,5 @@ NB SpringBoot is a NetBeans plugin for easing programming with the Spring Boot f
 
 ## Features
 
-[[Project wizards|new-project-wizards]]
-[[File templates|file-templates]]
+* [[Project wizards|new-project-wizards]]
+* [[File templates|file-templates]]
