@@ -1,1 +1,2 @@
-### Configuration properties file editor
+#### Properties name completion
+#### Properties value completion
