@@ -1,4 +1,5 @@
 # NB SpringBoot
+
 NB SpringBoot is a NetBeans plugin for easing programming with the Spring Boot framework.
 
 ## Features
@@ -7,3 +8,4 @@ NB SpringBoot is a NetBeans plugin for easing programming with the Spring Boot f
 * [[File templates|File-Templates]]
 * [[Configuration properties editor|Configuration-Properties-Editor]]
 * [[Maven pom code generators|Maven-Pom-Code-Generators]]
+* [[Plugin options|Options]]
