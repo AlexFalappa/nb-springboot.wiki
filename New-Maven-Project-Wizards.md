@@ -1,8 +1,6 @@
-## New maven project wizards
-
 The plugin adds two items to the *Maven* category in the *New Project* wizard:
 
-[[images/basic-project.png]]
+[[images/boot-templates.png]]
 
 ### Basic Project
 

@@ -4,9 +4,9 @@ The plugins options can be found in the *Spring Boot* tab under the *Java* categ
 
 [[images/options.png]]
 
-##### Initializr service options
+#### Spring Boot Initializr
 
-These options are used in the New project from Initializr wizard.
+These options are used in the `Spring Boot project (from Initializr)` _New Project_ wizard.
 
-* URL: this is the web service URL
-* Timeout: web service timeout in seconds
+* __Service URL__: this is the Spring Initializr web service URL to use
+* __Service Timeout__: web service timeout in seconds
