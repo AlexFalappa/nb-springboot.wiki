@@ -4,13 +4,13 @@ The plugin adds two items to the *Maven* category in the *New Project* wizard:
 
 ### Basic Project
 
-After selecting *Spring Boot project (basic)* on the second wizard page choose the project directory name and location.
-
+This item creates a minimal maven project using Spring Boot. Its roughly equivalent to using the Spring Initializr service accepting all the default values.  
+After selecting *Spring Boot project (basic)* on the second wizard page choose the project directory name and location.  
 The generated project structure is as follows:
 
 ![](images/basic-project.png)
 
-The generated project includes the `spring-configuration-processor` already set-up as a dependency in its `pom.xml`. The wizard also configures the **Run** and **Debug** actions for the project to invoke the `run` goal of the maven spring-boot plugin.
+The generated project includes the `spring-configuration-processor` already set-up as a dependency in its `pom.xml`. The wizard also configures the **Run** and **Debug** actions for the project to invoke the `run` goal of the [maven spring-boot plugin](http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-running-your-application.html#using-boot-running-with-the-gradle-plugin).
 
 ### Initializr Project
 
@@ -18,7 +18,7 @@ After selecting *Spring Boot project (from Initializr)* on the wizard retrieves 
 
 ![](images/initializr-wizard-1.png)
 
-The second wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Dependencies not available for the chosen boot version are grayed out and hovering on the checkboxes a description tooltip is shown:
+The second wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. Dependencies not available for the chosen boot version are grayed out:
 
 ![](images/initializr-wizard-2.png)
 
@@ -26,6 +26,6 @@ On the final wizard page choose the project directory name and location.
 
 ![](images/initializr-wizard-3.png)
 
-With the choices made in the pictures above the generated project structure is as follows:
+As an example, with the choices made in the pictures above the generated project structure is as follows:
 
 ![](images/initializr-project.png)
