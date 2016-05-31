@@ -1,7 +1,27 @@
+The plugin contributes some code generators to those available when editing Maven `pom.xml` files:
 ![](images/codegen-pom.png)
 
-### Spring configuration processor dependency
+Snippets are generated into the nearest location to the cursor allowing a `<dependencies>` tag according to the [pom model](https://maven.apache.org/ref/3.3.9/maven-model/maven.html).
 
-### Spring Boot DevTools dependency
-
-### Spring Actuator dependency
+- **Spring configuration processor dependency**: adds the followung dependency block:
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-configuration-processor</artifactId>
+    <optional>true</optional>
+<dependency>
+```
+- **Spring Boot DevTools dependency**: adds the following dependency block:
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-devtools</artifactId>
+</dependency>
+```
+- **Spring Actuator dependency**: adds the following dependency block:
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-actuator</artifactId>
+</dependency>
+```
