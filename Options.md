@@ -2,7 +2,7 @@
 
 The plugins options can be found in the *Spring Boot* tab under the *Java* category in the `Tools` > `Options` dialog:
 
-[[images/options.png]]
+![](images/options.png)
 
 #### Spring Boot Initializr
 
