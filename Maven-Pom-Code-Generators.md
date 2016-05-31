@@ -1,9 +1,9 @@
-The plugin contributes some code generators to those available when editing Maven `pom.xml` files:
-![](images/codegen-pom.png)
+The plugin contributes some code generators to those available when editing Maven `pom.xml` files: ![](images/codegen-pom.png)
 
 Snippets are generated into the nearest location to the cursor allowing a `<dependencies>` tag according to the [pom model](https://maven.apache.org/ref/3.3.9/maven-model/maven.html).
 
-- **Spring configuration processor dependency**: adds the followung dependency block:
+-	**Spring configuration processor dependency**: adds the followung dependency block:
+
 ```
 <dependency>
     <groupId>org.springframework.boot</groupId>
@@ -11,14 +11,18 @@ Snippets are generated into the nearest location to the cursor allowing a `<depe
     <optional>true</optional>
 <dependency>
 ```
-- **Spring Boot DevTools dependency**: adds the following dependency block:
+
+-	**Spring Boot DevTools dependency**: adds the following dependency block:
+
 ```
 <dependency>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-devtools</artifactId>
 </dependency>
 ```
-- **Spring Actuator dependency**: adds the following dependency block:
+
+-	**Spring Actuator dependency**: adds the following dependency block:
+
 ```
 <dependency>
     <groupId>org.springframework.boot</groupId>
