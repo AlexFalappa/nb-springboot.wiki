@@ -18,11 +18,17 @@ After selecting *Spring Boot project (from Initializr)* on the wizard retrieves 
 
 ![](images/initializr-wizard-1.png)
 
-The second wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. Dependencies not available for the chosen boot version are grayed out:
+Parameters are validated and advance to next page is prevented in case of malformed values.
+
+The third wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. Dependencies not available for the chosen boot version are grayed out:
 
 ![](images/initializr-wizard-2.png)
 
-On the final wizard page choose the project directory name and location.
+It's also possible to filter dependencies by name using the top right filter textfield:
+
+![](images/initializr-wizard-2-filter.png)
+
+On the final wizard page choose the project directory name and location. There are also options to remove the maven wrapper files from the generated project (useful only when building from the command line and not supported by NetBeans), automatically add the spring configuration processor dependency and finally set-up NetBeans maven project configuration to run/debug the project using the spring maven plugin (`spring-boot:run` goal):
 
 ![](images/initializr-wizard-3.png)
 
