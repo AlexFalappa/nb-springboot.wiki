@@ -20,15 +20,18 @@ After selecting *Spring Boot project (from Initializr)* on the wizard retrieves 
 
 Parameters are validated and advance to next page is prevented in case of malformed values.
 
-The third wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. Dependencies not available for the chosen boot version are grayed out:
+The third wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. Dependencies not available for the chosen boot version are grayed out and the required boot versions are highlighted in the tooltip:
 
 ![](images/initializr-wizard-2.png)
 
-It's also possible to filter dependencies by name using the top right filter textfield:
+Dependencies can be filtered by name using the top right textfield:
 
 ![](images/initializr-wizard-2-filter.png)
 
-On the final wizard page choose the project directory name and location. There are also options to remove the maven wrapper files from the generated project (useful only when building from the command line and not supported by NetBeans), automatically add the spring configuration processor dependency and finally set-up NetBeans maven project configuration to run/debug the project using the spring maven plugin (`spring-boot:run` goal):
+The last wizard page allows to choose the project directory name and location. There are also options to:
+- remove the maven wrapper files from the generated project (useful only when building from the command line and not supported by NetBeans)
+- add the `spring-configuration-processor` dependency to the `pom.xml`
+- configure the **Run** and **Debug** actions for the project to invoke the `run` goal of the [maven spring-boot plugin](http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-running-your-application.html#using-boot-running-with-the-gradle-plugin)
 
 ![](images/initializr-wizard-3.png)
 
