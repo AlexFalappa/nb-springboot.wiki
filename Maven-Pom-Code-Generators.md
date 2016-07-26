@@ -1,4 +1,7 @@
-The plugin contributes some code generators to those available when editing Maven `pom.xml` files: ![](images/codegen-pom.png)
+The plugin contributes some code generators to those available when editing Maven `pom.xml` files.
+
+See how code generators works [here](https://www.youtube.com/watch?v=zi_12-CNjEY)
+![](images/codegen-pom.png)
 
 Snippets are generated into the nearest location to the cursor allowing a `<dependencies>` tag according to the [pom model](https://maven.apache.org/ref/3.3.9/maven-model/maven.html).
 

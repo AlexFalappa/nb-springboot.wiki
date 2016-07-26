@@ -14,7 +14,9 @@ The generated project includes the `spring-configuration-processor` already set-
 
 ### Initializr Project
 
-This item creates a maven project using the *Spring Initializr* web service. After selecting *Spring Boot project (from Initializr)* on the wizard retrieves some metadata from the service and presents some generation parameters on the second page:
+This item creates a maven project using the *Spring Initializr* web service. See a working session [here](https://www.youtube.com/watch?v=Z4kriMqNTrI).
+
+After selecting *Spring Boot project (from Initializr)* on the wizard retrieves some metadata from the service (see the [options chapter](https://github.com/AlexFalappa/nb-springboot/wiki/Options) for configuration details) and presents some generation parameters on the second page:
 
 ![](images/initializr-wizard-1.png)
 

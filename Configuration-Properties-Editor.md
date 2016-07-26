@@ -2,6 +2,8 @@ The plugin enhances the standard NetBeans properties file editor when *Spring Bo
 
 The enhanced properties file editor adds Spring Boot configuration properties name and value completion and documentation based on processing of standard [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html).
 
+See it in action [here](https://www.youtube.com/watch?v=80eYU2Sw79Q).
+
 ##### Properties name completion
 
 Properties names are completed trough a substring search. Documentation of the currently selected property in the completion list is shown.
