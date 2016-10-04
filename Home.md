@@ -10,7 +10,7 @@ Features
 -	[File templates](File-Templates)
 -	[Configuration properties editor](Configuration-Properties-Editor)
 -	[Maven pom code generators](Maven-Pom-Code-Generators)
--	[Plugin options](Options)
+-	[Plugin options](Plugin-Options)
 -	[Devtools Reload](Devtools-Reload-Support)
 -	[Project property panel](Project-Properties)
 

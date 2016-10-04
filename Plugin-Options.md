@@ -1,5 +1,3 @@
-### Plugin options
-
 The plugins options can be found in the *Spring Boot* tab under the *Java* category in the NetBeans option dialog (`Tools` > `Options`\):
 
 ![](images/options.png)
