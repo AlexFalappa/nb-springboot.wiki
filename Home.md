@@ -6,11 +6,13 @@ NB SpringBoot is a NetBeans plugin to enhance the IDE support for programming wi
 Features
 --------
 
--	[New project wizards](New-Maven-Project-Wizards)
--	[New file templates](File-Templates)
+-	[Project wizards](New-Maven-Project-Wizards)
+-	[File templates](File-Templates)
 -	[Configuration properties editor](Configuration-Properties-Editor)
 -	[Maven pom code generators](Maven-Pom-Code-Generators)
 -	[Plugin options](Options)
+-	[Devtools Reload](Devtools-Reload-Support)
+-	[Project property panel](Project-Properties)
 
 Requirements and Installation
 -----------------------------
@@ -28,3 +30,5 @@ The plugin was mentioned/reviewed in the following blog-posts:
 
 -	[NetBeans IDE plugin supporting programming with Spring Boot](http://info.michael-simons.eu/2016/06/19/netbeans-ide-plugin-supporting-programming-with-spring-boot/)
 -	[Playing with Spring Boot and Docker in NetBeans IDE](https://jaxenter.com/playing-with-spring-boot-docker-in-netbeans-ide-127672.html)
+-	[Spring Boot 1.4 Tools for NetBeans IDE](https://jaxenter.com/netbeans/128246)
+-	[NetBeans, Maven and Spring Boot… more fun together](http://info.michael-simons.eu/2016/09/10/netbeans-maven-and-spring-boot-more-fun-together/)
