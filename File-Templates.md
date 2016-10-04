@@ -24,9 +24,9 @@ See how to use file templates [here](https://www.youtube.com/watch?v=E-oslz_gNSQ
 
 ![](images/templates-additionalmeta.png)
 
-### Spring
+### Spring Framework
 
-![](images/templates-spring.png)
+![](images/templates-springframework.png)
 
 **Configuration Class**: creates a Spring beans Java configuration class, i.e. a class annotated with `@Configuration`.
 
@@ -34,17 +34,9 @@ See how to use file templates [here](https://www.youtube.com/watch?v=E-oslz_gNSQ
 
 **Service Class**: creates a Spring bean intended as a service implementation, i.e. a class annotated with `@Service`.
 
-### Spring MVC
-
-![](images/templates-springmvc.png)
-
 **Controller Class**: creates a Spring MVC controller class, i.e. a class annotated with `@Controller`, with a basic method annotated with `@RequestMapping`.
 
 **REST Controller Class**: creates a Spring MVC REST controller class with , i.e. a class annotated with `@RestController` and `@RequestMapping`, with a set of methods responding to the various HTTP verbs on a resource.
-
-### Spring Data
-
-![](images/templates-springdata.png)
 
 **Repository Interface**: creates a Spring Data repository interface. The wizard allows to choose the base repository interface to extend and to specify the entity and interface class names.
 

@@ -5,7 +5,7 @@ The plugin adds two items to the *Maven* category in the *New Project* wizard:
 ### Basic Project
 
 This item creates a minimal maven project using Spring Boot. Its roughly equivalent to using the Spring Initializr service accepting all the default values.  
-After selecting *Spring Boot project (basic)* on the second wizard page choose the project directory name and location.  
+After selecting *Spring Boot basic project* on the second wizard page choose the project directory name and location.  
 The generated project structure is as follows:
 
 ![](images/basic-project.png)
@@ -16,7 +16,7 @@ The generated project includes the `spring-configuration-processor` already set-
 
 This item creates a maven project using the *Spring Initializr* web service. See a working session [here](https://www.youtube.com/watch?v=Z4kriMqNTrI).
 
-After selecting *Spring Boot project (from Initializr)* on the wizard retrieves some metadata from the service (see the [options chapter](https://github.com/AlexFalappa/nb-springboot/wiki/Options) for configuration details) and presents some generation parameters on the second page:
+After selecting *Spring Boot Initializr project* on the wizard retrieves some metadata from the service (see the [options chapter](https://github.com/AlexFalappa/nb-springboot/wiki/Options) for configuration details) and presents some generation parameters on the second page:
 
 ![](images/initializr-wizard-1.png)
 
