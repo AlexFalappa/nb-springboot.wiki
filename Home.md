@@ -11,7 +11,7 @@ Features
 -	[Configuration properties editor](Configuration-Properties-Editor)
 -	[Maven pom code generators](Maven-Pom-Code-Generators)
 -	[Plugin options](Plugin-Options)
--	[Devtools Reload](Devtools-Reload-Support)
+-	[Devtools Restart](Devtools-Restart-Support)
 -	[Project property panel](Project-Properties)
 
 Requirements and Installation
