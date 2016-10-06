@@ -13,6 +13,7 @@ Features
 -	[Plugin options](Plugin-Options)
 -	[Devtools manual restart](Devtools-Manual-Restart)
 -	[Project property panel](Project-Properties)
+-	[Navigator panel](Navigator-Panel)
 
 Requirements and Installation
 -----------------------------
