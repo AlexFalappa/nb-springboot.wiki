@@ -31,4 +31,4 @@ The plugin was mentioned/reviewed in the following blog-posts:
 -   [NetBeans, Maven and Spring Boot… more fun together](http://info.michael-simons.eu/2016/09/10/netbeans-maven-and-spring-boot-more-fun-together/)
 -   [Webinar: Java web apps with Spring and Vaadin](https://www.youtube.com/watch?v=6FjjVKmEdY4&list=PLcRrh9hGNalnmA1mbDS0NBuq6N3Mnw2u1)
 
-Follow **aless_falappa** on _Twitter_ to be updated on new releases and ongoing development.
+Follow `@aless_falappa` on _Twitter_ to be updated on new releases and ongoing development.
