@@ -1,14 +1,16 @@
 The plugin adds a **Spring Boot** page to the project properties of maven projects when spring boot dependencies are detected and the project is run/debugged trough the maven spring-boot plugin.
 
+When running/debugging the project trough the _maven spring-boot plugin_ the standard _Run_ page is disabled due to the custom configuration the plugin makes in the _Actions_ page.
+
+**Note**: all the options take effect after application relaunch.
+
 ![](images/project-properties.png)
 
 ### Devtools manual application restart
 
 The checkbox allows to enable or disable spring boot developer tools manual restart trigger.
 
-**Note**: this checkbox appears only if the project actually has a `spring-boot-devtools` maven dependency.
-
-**Note**: the option takes effect after application relaunch.
+**Note**: this checkbox is enabled only if the project actually has a `spring-boot-devtools` maven dependency.
 
 ### Launch options
 
@@ -18,11 +20,11 @@ The **Force color output** checkbox activates color logging in NetBeans Output w
 
 ### Application arguments
 
-Command line arguments are passed to the running application even when running/debugging the project trough the _maven spring-boot plugin_. In the latter case the standard _Run_ page is disabled due to the custom configuration the plugin makes in the _Actions_ page.
+This textfield allows to specify command line arguments passed to the launched application.
 
 ### VM Options
 
-The textfield allows to specify JVM options used to run the application. The **Add options for launch optimization** add a set of VM options to reduce application startup time (as indicated [here](https://github.com/dsyer/spring-boot-startup-bench) by one of the Spring Boot developers).
+This textfield allows to specify JVM options used to run the application. The **Add options for launch optimization** add a set of VM options to reduce application startup time (as indicated [here](https://github.com/dsyer/spring-boot-startup-bench) by one of the Spring Boot developers).
 
 ### Override configuration properties
 
