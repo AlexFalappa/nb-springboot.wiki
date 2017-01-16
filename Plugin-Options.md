@@ -11,7 +11,7 @@ These options are used in the `Spring Boot Initializr project` wizard.
 
 #### Default project launch options
 
-These options are used as default launch options in the project wizards. After wizard completion they can be customized on a per project basis trough the [Spring Boot project properties panel](Project-Properties).
+These options are used as default launch options for newly created projects. After wizard completion they can be customized on a per project basis trough the [Spring Boot project properties panel](Project-Properties).
 
 -   **Devtools restart manual trigger**: if Spring Boot Devtools are used in the project enable manual trigger trough the toolbar button or key shortcut instead of restarting on class modification.
 -   **Force color output**: enable color in NetBeans Output window
