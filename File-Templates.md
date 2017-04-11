@@ -36,8 +36,8 @@ See how to use file templates [here](https://www.youtube.com/watch?v=E-oslz_gNSQ
 
 **Controller Class**: creates a Spring MVC controller class, i.e. a class annotated with `@Controller`, with a basic method annotated with `@RequestMapping`.
 
-**REST Controller Class**: creates a Spring MVC REST controller class with , i.e. a class annotated with `@RestController` and `@RequestMapping`, with a set of methods responding to the various HTTP verbs on a resource.
+**REST Controller Class**: creates a Spring MVC REST controller class, i.e. a class annotated with `@RestController` and `@RequestMapping`, with a set of methods responding to the various HTTP verbs on a resource.
 
-**Repository Interface**: creates a Spring Data repository interface. The wizard allows to choose the base repository interface to extend and to specify the entity and interface class names.
+**Repository Interface**: creates a Spring Data repository interface. The wizard allows to choose the base repository interface to extend and to specify the entity and identification class names.
 
 ![](images/templates-repository.png)
