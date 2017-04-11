@@ -26,3 +26,5 @@ Performs the following modifications to the current `pom.xml`:
 -   adds the `spring-boot-maven-plugin` to the plugins in the `build` section
 -   adds a `spring-boot-starter` compile dependency
 -   adds a `spring-boot-starter-test` test dependency
+
+> **Please note:** this code generator only modifies the `pom.xml` file, it does not make modifications to project structure or NetBeans project options. Whenever possible use one of the project wizards.
