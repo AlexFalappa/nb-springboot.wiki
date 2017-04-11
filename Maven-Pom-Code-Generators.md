@@ -1,34 +1,28 @@
 The plugin contributes some code generators to those available when editing Maven `pom.xml` files.
 
-See how code generators works [here](https://www.youtube.com/watch?v=zi_12-CNjEY)
-![](images/codegen-pom.png)
+##### Spring Boot Dependencies
 
-Snippets are generated into the nearest location to the cursor allowing a `<dependencies>` tag according to the [pom model](https://maven.apache.org/ref/3.3.9/maven-model/maven.html).
+Available while editing a Maven `pom.xml` file of a Spring Boot project:
 
--	**Spring configuration processor dependency**: adds the followung dependency block:
+![](images/codegen-bootdep.png)
 
-```
-<dependency>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-configuration-processor</artifactId>
-    <optional>true</optional>
-<dependency>
-```
+Presents a dialog that allows to choose one of the Spring Boot opinionated dependencies:
 
--	**Spring Boot DevTools dependency**: adds the following dependency block:
+![](images/codegen-bootdepdialog.png)
 
-```
-<dependency>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-devtools</artifactId>
-</dependency>
-```
+The dialog offers functionalities similar to the third step of the [Initializr Project wizard](New-Maven-Project-Wizards), that is allows to filter dependencies, shows item descriptions in a tooltip and opens documentation links.
 
--	**Spring Actuator dependency**: adds the following dependency block:
+Spring Boot version is detected from the pom or can be choosen in the dialog.
 
-```
-<dependency>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-actuator</artifactId>
-</dependency>
-```
+##### Inject Spring Boot Setup
+
+Available while editing a Maven `pom.xml` file of a non Spring Boot project:
+
+![](images/codegen-injectboot.png)
+
+Performs the following modifications to the current `pom.xml`:
+
+-   makes it a child of `spring-boot-starter-parent` (adds a `parent` declaration)
+-   adds the `spring-boot-maven-plugin` to the plugins in the `build` section
+-   adds a `spring-boot-starter` compile dependency
+-   adds a `spring-boot-starter-test` test dependency
