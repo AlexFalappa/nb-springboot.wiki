@@ -24,7 +24,7 @@ After selecting _Spring Boot Initializr project_ on the wizard retrieves some me
 
 Parameters are validated and advance to next page is blocked in case of malformed values.
 
-The third wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. Dependencies not available for the chosen boot version are grayed out and the required boot versions are highlighted in the tooltip:
+The third wizard page allows to select the desired Spring Boot version and choose the desired dependencies. Hovering on the checkboxes a description tooltip is shown. The two small buttons on some dependencies open related  documentation links, respectively the reference and the guide, in the platform browser. Dependencies not available for the chosen boot version are grayed out and the required boot versions are highlighted in the tooltip:
 
 ![](images/initializr-wizard-2.png)
 
@@ -42,7 +42,3 @@ The last wizard page allows to choose the project directory name and location. T
 The wizard marks the devtools dependency, if selected, as optional as [recommended in the documentation](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#using-boot-devtools).
 
 The generated project respects the default launch options specified in the [global plugin options](Plugin-Options).
-
-As an example, with the choices made in the pictures above the generated project structure is as follows:
-
-![](images/initializr-project.png)
