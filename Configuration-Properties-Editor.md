@@ -1,8 +1,24 @@
-The plugin enhances the standard NetBeans properties file editor when *Spring Boot* is detected on the project classpath.
+The plugin recognizes _Spring Boot_ configuration properties files and opens them in a specific editor.
 
-The enhanced properties file editor adds Spring Boot configuration properties name and value completion and documentation based on processing of standard [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html).
+![](images/cfgeditor-syntaxhighlighting.png)
+
+Recognized file name patterns are:
+- `application.properties`
+- `application-<profile>.properties`
+- `bootstrap.properties`
+- `bootstrap-profile.properties`
+
+The configuration properties file editor has an extended syntax highlighting and provides completion for configuration properties names and values together with documentation. Completion lists and documentation are obtained by processing of standard [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html).
 
 See it in action [here](https://www.youtube.com/watch?v=80eYU2Sw79Q).
+
+##### Syntax highlighting
+
+The extended syntax highlighting colorizes dot separated keys and key array notation.
+
+You can configure colors choosing _Tools_ > _Options_ and selecting in the _Fonts&Colors_ tab the _Spring Boot Configuration Properties_ language:
+
+![](images/cfgeditor-syntaxcolors.png)
 
 ##### Properties name completion
 
@@ -18,8 +34,8 @@ Property values from the [`hints` attribute](https://docs.spring.io/spring-boot/
 
 ##### Custom properties support
 
-If the spring configuration processor has been added as a maven dependency to the project, for example trough the [maven code generators](Maven-Pom-Code-Generators) provided by the plugin, spring configuration properties metadata is also generated for `@ConfigurationProperties` classes in the project and used to provide completion and documentation for user defined properties.
+If the `spring-configuration-processor` has been added as a maven dependency to the project, for example trough the [maven code generators](Maven-Pom-Code-Generators) provided by the plugin, Spring configuration properties metadata is also generated for `@ConfigurationProperties` classes in the project and used to provide completion and documentation for user defined properties.
 
 ![](images/cfgeditor-customprops.png)
 
-To [provide list of allowed values](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html#configuration-metadata-providing-manual-hints) for user defined properties create an `additional-spring-configuration-metadata.json` file in the `/META-INF` subdirectory of the project.
+To [provide lists of allowed values](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html#configuration-metadata-providing-manual-hints) for user defined properties create an `additional-spring-configuration-metadata.json` file in the `/META-INF` subdirectory of the project.
