@@ -30,5 +30,6 @@ The plugin was mentioned/reviewed in the following blog-posts:
 -   [Spring Boot 1.4 Tools for NetBeans IDE](https://jaxenter.com/netbeans/128246)
 -   [NetBeans, Maven and Spring Boot… more fun together](http://info.michael-simons.eu/2016/09/10/netbeans-maven-and-spring-boot-more-fun-together/)
 -   [Webinar: Java web apps with Spring and Vaadin](https://www.youtube.com/watch?v=6FjjVKmEdY4&list=PLcRrh9hGNalnmA1mbDS0NBuq6N3Mnw2u1)
+-   [How to write a Java EE application using Spring Boot and Docker on NetBeans IDE 8.2](https://jaxenter.com/how-to-write-a-java-ee-application-using-spring-boot-and-docker-on-netbeans-ide-8-2-133200.html)
 
 Follow `@aless_falappa` on _Twitter_ to be updated on new releases and ongoing development.
