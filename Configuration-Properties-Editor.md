@@ -6,7 +6,7 @@ Recognized file name patterns are:
 - `application.properties` and `application-<profile>.properties`
 - `bootstrap.properties` and `bootstrap-<profile>.properties`
 
-The configuration properties file editor has an extended syntax highlighting and provides completion for configuration properties names and values together with documentation. Completion lists and documentation are obtained by processing of standard [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html).
+The configuration properties file editor has an extended syntax highlighting, configurable error highlighting and provides completion for configuration properties names and values together with documentation. Completion lists and documentation are obtained by processing of standard [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html).
 
 See it in action [here](https://www.youtube.com/watch?v=80eYU2Sw79Q).
 
@@ -17,6 +17,18 @@ The extended syntax highlighting colorizes dot separated keys and key array nota
 You can configure colors choosing _Tools_ > _Options_ and selecting in the _Fonts & Colors_ tab the _Spring Boot Configuration Properties_ language:
 
 ![](images/cfgeditor-syntaxcolors.png)
+
+##### Error highlighting
+
+Error highlighting is shown for:
+- *syntax errors*: such as wrong array notation, misplaced comments, unescaped special characters.
+- *duplicates*: repeating properties are flagged, by default, as warnings.
+- *data type mismatches*: configuration properties values are checked against the data type declared in the metadata and if the value string cannot be converted it is flagged as an error.
+
+![](images/cfgeditor-errorhighlighting.png)
+
+**Note**: data type mismatch only supports the most common data type conversions (for instance does not detect and make use of Spring converters declared in the project), if you think some important data type conversion is missing open an enhancement issue.
+**Note**: contrary to standard Java Properties notation where keys can be separated from values by whitespace, the configuration editor flags as syntax error the absence of a `:` or `=` separator.
 
 ##### Properties name completion
 
