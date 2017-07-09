@@ -9,7 +9,7 @@ Recognized file name patterns are:
 
 The configuration properties file editor has an extended syntax highlighting, configurable error highlighting and provides completion for configuration properties names and values together with documentation. Completion lists and documentation are obtained by processing of standard [Spring Boot configuration metadata](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html).
 
-##### Syntax highlighting
+#### Syntax highlighting
 
 The extended syntax highlighting colorizes dot separated keys and key array notation.
 
@@ -17,7 +17,7 @@ You can configure colors choosing *Tools* > *Options* and selecting in the *Font
 
 ![](images/cfgeditor-syntaxcolors.png)
 
-##### Error highlighting
+#### Error highlighting
 
 Error highlighting is shown for:
 
@@ -37,19 +37,23 @@ Error highlighting is shown for:
 
 **Note**: data type mismatch only supports the most common data type conversions (for instance does not detect and make use of Spring converters declared in the project), if you think some important data type conversion is missing open an enhancement issue.
 
-##### Properties name completion
+-	*unknown properties*: configuration properties for which there is no metadata are flagged, by default, as warnings.
+
+![](images/cfgeditor-unknown.png)
+
+#### Properties name completion
 
 Properties names are completed trough a substring search. Documentation of the currently selected property in the completion list is shown.
 
 ![](images/cfgeditor-namecompletion.png)
 
-##### Properties value completion
+#### Properties value completion
 
 Property values from the [`hints` attribute](https://docs.spring.io/spring-boot/docs/current/reference/html/configuration-metadata.html#configuration-metadata-hints-attributes) in spring configuration metadata are completed when completion is invoked after an equal sign.
 
 ![](images/cfgeditor-valuecompletion.png)
 
-##### Custom properties support
+#### Custom properties support
 
 If the `spring-configuration-processor` has been added as a maven dependency to the project, for example trough the [maven code generator](Maven-Pom-Code-Generators) provided by the plugin, Spring configuration properties metadata is also generated for `@ConfigurationProperties` classes in the project and used to provide completion and documentation for user defined properties.
 

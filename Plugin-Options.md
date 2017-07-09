@@ -27,4 +27,4 @@ The *Lists* section applies to completion list in the editor as well as to the p
 -	**Sort deprecated properties last**: whether to show deprecated configuration properties at the bottom of lists.
 -	**Show deprecated properties with level ERROR**: whether to show in lists also configuration properties marked with an ERROR deprecation level (this indicates removed configuration properties no longer bound)
 
-The *Editor Error Highlighting* section allows to disable or choose the type of error marks (error or warning) for each kind of check performed by the configuration properties editor.
+The *Editor Error Highlighting* section allows to disable or choose the severity of error marks (error or warning) for each kind of check performed by the configuration properties editor.
