@@ -2,6 +2,10 @@
 
 NB SpringBoot is a NetBeans plugin providing support in the IDE for programming with Spring and the Spring Boot frameworks.
 
+## Getting Started
+
+If you just installed the plugin and would like to have a tour of its features follow the [Quick Tour](Quick-Tour).
+
 ## Features
 
 -   [Project wizards](New-Maven-Project-Wizards)
