@@ -1,8 +1,8 @@
 The plugin adds a series of file templates useful when programming with the *Spring* and *Spring Boot* frameworks.
 
-The templates appear in the *New File* dialog when a maven project containing the relevant dependencies on *spring-boot-starters* is selected. For example the *Repository Interface* template of the *Spring Data* category appears only if the selected maven project has a dependency on `spring-boot-starter-data-jpa`.
+The templates appear in the *New File* dialog when a maven project is selected and that project contains specific *spring-boot-starter* dependencies. For example the *Repository Interface* template of the *Spring Data* category appears only if the selected maven project has a dependency on `spring-boot-starter-data-jpa`.
 
-The maven project must be selected in the *Project* view before choosing *File > New File...*. Alternatively right-click on the project icon in the *Project* view and choose *Other...* from the contextual menu.
+The maven project must be selected in the *Project* view before choosing *File > New File...*. Alternatively right-click on the project icon in the *Project* view and choose *New File > Other...* from the contextual menu.
 
 ### Spring Boot
 
@@ -32,9 +32,13 @@ The maven project must be selected in the *Project* view before choosing *File >
 
 **Service Class**: creates a Spring bean intended as a service implementation, i.e. a class annotated with `@Service`.
 
-**Controller Class**: creates a Spring MVC controller class, i.e. a class annotated with `@Controller`, with a basic method annotated with `@RequestMapping`.
+**Controller Class**: creates a Spring MVC controller class, i.e. a class annotated with `@Controller`, with a basic method annotated with `@RequestMapping`. The wizard allows to choose whether to generate error managing code.
 
-**REST Controller Class**: creates a Spring MVC REST controller class, i.e. a class annotated with `@RestController` and `@RequestMapping`, with a set of methods responding to the various HTTP verbs on a resource.
+    TODO: insert dialog screenshot here
+
+**REST Controller Class**: creates a Spring MVC REST controller class, i.e. a class annotated with `@RestController` and `@RequestMapping`. The wizard allows to choose whether to create a set of methods responding to the various HTTP verbs on a resource and whether to generate error managing code.
+
+    TODO: insert dialog screenshot here
 
 **Repository Interface**: creates a Spring Data repository interface. The wizard allows to choose the base repository interface to extend and to specify the entity and identification class names.
 
