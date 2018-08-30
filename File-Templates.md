@@ -4,8 +4,6 @@ The templates appear in the *New File* dialog when a maven project containing th
 
 The maven project must be selected in the *Project* view before choosing *File > New File...*. Alternatively right-click on the project icon in the *Project* view and choose *Other...* from the contextual menu.
 
-See how to use file templates [here](https://www.youtube.com/watch?v=E-oslz_gNSQ).
-
 ### Spring Boot
 
 ![](images/templates-springboot.png)

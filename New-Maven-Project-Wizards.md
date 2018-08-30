@@ -16,7 +16,7 @@ The generated project respects the default launch options specified in the [glob
 
 ### Initializr Project
 
-This item creates a maven project using the _Spring Initializr_ web service. See a working session [here](https://www.youtube.com/watch?v=Z4kriMqNTrI).
+This item creates a maven project using the _Spring Initializr_ web service.
 
 After selecting _Spring Boot Initializr project_ on the wizard retrieves some metadata from the service (see the [options chapter](https://github.com/AlexFalappa/nb-springboot/wiki/Options) for configuration details) and presents some generation parameters on the second page:
 
