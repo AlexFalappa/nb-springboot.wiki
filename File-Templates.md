@@ -34,11 +34,11 @@ The maven project must be selected in the *Project* view before choosing *File >
 
 **Controller Class**: creates a Spring MVC controller class, i.e. a class annotated with `@Controller`, with a basic method annotated with `@RequestMapping`. The wizard allows to choose whether to generate error managing code.
 
-    TODO: insert dialog screenshot here
+![](images/templates-controller.png)
 
 **REST Controller Class**: creates a Spring MVC REST controller class, i.e. a class annotated with `@RestController` and `@RequestMapping`. The wizard allows to choose whether to create a set of methods responding to the various HTTP verbs on a resource and whether to generate error managing code.
 
-    TODO: insert dialog screenshot here
+![](images/templates-restcontroller.png)
 
 **Repository Interface**: creates a Spring Data repository interface. The wizard allows to choose the base repository interface to extend and to specify the entity and identification class names.
 
