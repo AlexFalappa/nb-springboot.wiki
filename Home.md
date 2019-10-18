@@ -1,6 +1,6 @@
 # NB SpringBoot
 
-NB SpringBoot is a NetBeans plugin providing support in the IDE for programming with Spring and the Spring Boot frameworks.
+NB SpringBoot is a NetBeans plugin providing support in the IDE for programming with Spring Framework and Spring Boot.
 
 ## Getting Started
 
@@ -19,7 +19,7 @@ If you just installed the plugin and would like to have a tour of its features f
 
 ## Requirements and Installation
 
-The plugin requires **NetBeans 8.1** or above running on **JDK 7** or above.
+The plugin requires **NetBeans 8.2** or above running on **JDK 8** or above.
 
 The plugin is available in the _Plugin Portal Update Center_ thus it can be downloaded and installed trough _Tools > Plugins > Available Plugins_.
 
